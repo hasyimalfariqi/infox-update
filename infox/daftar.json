@@ -1,0 +1,22 @@
+{
+    "kanal": "infox",
+    "rilis": [
+        {
+            "payload": {
+                "jenis": "update",
+                "paket": "infox",
+                "versi": "0.1.0.158",
+                "commit": "ed48c36e2859",
+                "tanggal": "2026-12-21 15:24",
+                "sha256": "c78b771e55e6e78b9a91c0079dee6318825993565779305ddf9f66e58e64f89f",
+                "ukuran": 5935476,
+                "berkas": "infox-0.1.0.158-ed48c36e2859.ixu",
+                "zip_sha256": "f549fe3f016b42909908e5ed9d978cc5e72f18fbf670dc98015502fa1c153dca",
+                "enkripsi": "aes-256-gcm",
+                "catatan": "Desain POP sendiri, Mutasi masuk, keyboard Promosi, urut dan saring kolom editor, cari nama barang, Filter lain Master Barang, import label harga turun dan per supplier.",
+                "terbit": "2026-12-21 15:26:16"
+            },
+            "tanda_tangan": "aAwBsz5t/G8IOmhiRrECBeseMqCyg9H6/3u9VO6VeTKpXTlWNR6Bf5HwzOyzpi9qmDSoBa3NA70uepXfJX8uG5nIroIcO/Gm/yzJ/x2dyBsvyGQIEgHwTGlNSq6J8BPAnfXdpfyeO2OwoxsndJbCc8HScmhn6w/X5r+ryBhwK2f+9D57Gg3o7l1uderZY5M7YzYs6hVFDEUFRzJd9N0i1SP7e39KUTEV2+hTB8/PoB5Rr05Fqvgu4cIrfA2iHHhX8SJ/VppMIVmTjphoIFjNJDyOvKXRcWY6FLPfij7fk6NUGfBMNIkKjhBsiec3QsLbWOYruMDHW9NoHoPUaoRwQQ=="
+        }
+    ]
+}
