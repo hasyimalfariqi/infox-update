@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.158",
-        "commit": "ed48c36e2859",
-        "tanggal": "2026-12-21 15:24",
-        "sha256": "c78b771e55e6e78b9a91c0079dee6318825993565779305ddf9f66e58e64f89f",
-        "ukuran": 5935476,
-        "berkas": "infox-0.1.0.158-ed48c36e2859.ixu",
-        "zip_sha256": "f549fe3f016b42909908e5ed9d978cc5e72f18fbf670dc98015502fa1c153dca",
+        "versi": "0.1.0.167",
+        "commit": "1fee1f713573",
+        "tanggal": "2026-12-22 04:21",
+        "sha256": "01097aa99ec2b8366e198410d312f588af411726dc549aeb08be0a8d3c8f212b",
+        "ukuran": 5954639,
+        "berkas": "infox-0.1.0.167-1fee1f713573.ixu",
+        "zip_sha256": "f11a6763a77bfec2c3c9dd3ee646ed30528dda1a6c5e3de39a4cbe67f0ef20ee",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Desain POP sendiri, Mutasi masuk, keyboard Promosi, urut dan saring kolom editor, cari nama barang, Filter lain Master Barang, import label harga turun dan per supplier.",
-        "terbit": "2026-12-21 15:26:16"
+        "catatan": "Account kosong dari PO luar inFox, promo supplier/departemen di import Cetak Label, menu Promo Kupon, tanda Tanpa promo member di Daftar Promosi",
+        "terbit": "2026-12-22 04:29:56"
     },
-    "tanda_tangan": "aAwBsz5t/G8IOmhiRrECBeseMqCyg9H6/3u9VO6VeTKpXTlWNR6Bf5HwzOyzpi9qmDSoBa3NA70uepXfJX8uG5nIroIcO/Gm/yzJ/x2dyBsvyGQIEgHwTGlNSq6J8BPAnfXdpfyeO2OwoxsndJbCc8HScmhn6w/X5r+ryBhwK2f+9D57Gg3o7l1uderZY5M7YzYs6hVFDEUFRzJd9N0i1SP7e39KUTEV2+hTB8/PoB5Rr05Fqvgu4cIrfA2iHHhX8SJ/VppMIVmTjphoIFjNJDyOvKXRcWY6FLPfij7fk6NUGfBMNIkKjhBsiec3QsLbWOYruMDHW9NoHoPUaoRwQQ=="
+    "tanda_tangan": "mjxT2UwsjAIaPZ80nNwyBzkPYKMyBVFqVKEgp6k7CgzrERvR3eWsV+mULqP974WM7IG0Nx9qGrMHG4Cytfvay1SFpum/QGvlhg48U4cD0/AYGiGiOhziQWQGDq+HOKDWcL+DgXu4bvdpRcT6f+KnsOj/cbrwjIubPkyNRO5N/hXsnj+WtwdVLAQ2FLrVsq6oQfjyjKbbaBxcNeV6v6d6QOpvhleOPiCrecssHrOja5g4Z55rJIgQCnccIncewp4RRHVAF/wPSNkjkZWprPdeqwKOaKHyZmDc7qjQOgLKYF74+BD52QeJG4sgwS7In7PC4GoTsZ/lkVoP+B5jjf9klw=="
 }
