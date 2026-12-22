@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.167",
-        "commit": "1fee1f713573",
-        "tanggal": "2026-12-22 04:21",
-        "sha256": "01097aa99ec2b8366e198410d312f588af411726dc549aeb08be0a8d3c8f212b",
-        "ukuran": 5954639,
-        "berkas": "infox-0.1.0.167-1fee1f713573.ixu",
-        "zip_sha256": "f11a6763a77bfec2c3c9dd3ee646ed30528dda1a6c5e3de39a4cbe67f0ef20ee",
+        "versi": "0.1.0.171",
+        "commit": "dea0b9ad0fe5",
+        "tanggal": "2026-12-22 22:50",
+        "sha256": "9a9183357a389c383735e0fde99f771a208c4d44ca4578bd0a41a07022fca7c3",
+        "ukuran": 5983744,
+        "berkas": "infox-0.1.0.171-dea0b9ad0fe5.ixu",
+        "zip_sha256": "0926ee84580dd3f2ee321a3c5c5bde33ac167cae4a8ffd87af6fd8843330e884",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Account kosong dari PO luar inFox, promo supplier/departemen di import Cetak Label, menu Promo Kupon, tanda Tanpa promo member di Daftar Promosi",
-        "terbit": "2026-12-22 04:29:56"
+        "catatan": "Pantau Galat dengan saklar Catat galat, Cek Barcode dengan download dari sumber data, pilihan index barcode di Cek database",
+        "terbit": "2026-12-22 22:55:26"
     },
-    "tanda_tangan": "mjxT2UwsjAIaPZ80nNwyBzkPYKMyBVFqVKEgp6k7CgzrERvR3eWsV+mULqP974WM7IG0Nx9qGrMHG4Cytfvay1SFpum/QGvlhg48U4cD0/AYGiGiOhziQWQGDq+HOKDWcL+DgXu4bvdpRcT6f+KnsOj/cbrwjIubPkyNRO5N/hXsnj+WtwdVLAQ2FLrVsq6oQfjyjKbbaBxcNeV6v6d6QOpvhleOPiCrecssHrOja5g4Z55rJIgQCnccIncewp4RRHVAF/wPSNkjkZWprPdeqwKOaKHyZmDc7qjQOgLKYF74+BD52QeJG4sgwS7In7PC4GoTsZ/lkVoP+B5jjf9klw=="
+    "tanda_tangan": "XO9XT2gv7Prl+DytVC3F6hsOJyNxjeUt6VwYbBsxibDApgC7ajD+kJJIkTtnUvcRWxvj0GGJ28fUZXvC0Y1CiIqpn3ZqCJX3CpGM8Uyo4/AgZdWLwC2WAQNoc34XeaYg323N1Thhc4SiovTTrgqI3/nZTBWbS+cfI5dPSU7f80qjaE8JIo7744ckNaQgXgN7klrFlWmOvaGlDr0+J3KUY2pLWQPYC1xyjb9hmADMVXvsAtr0S1hBs/UrNZ/EV/mKgFJ6+lZPnI5802Dey4rs/D9esxXzrhhtSpvx9REAj5g3WYv/lnB4UW/WTd7WV1ToN/zkDdLp7EQJuWvCZaKTIQ=="
 }
