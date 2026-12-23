@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.174",
-        "commit": "5d746834e634",
-        "tanggal": "2026-12-23 06:09",
-        "sha256": "53b9d253e3b457c4b50eff7e66f61569dc659f1a85051fcb79a93305fd98d20a",
-        "ukuran": 5984511,
-        "berkas": "infox-0.1.0.174-5d746834e634.ixu",
-        "zip_sha256": "c74a50f97f19b5de86276ec9a992baf3ab0d7c4aee8833b580a30535f58cda32",
+        "versi": "0.1.0.177",
+        "commit": "760f2afdfbef",
+        "tanggal": "2026-12-23 07:19",
+        "sha256": "fc196b9f8788acb3ad25fd546e48021f61f89e91839478cf05ce59e875b91d50",
+        "ukuran": 5991781,
+        "berkas": "infox-0.1.0.177-760f2afdfbef.ixu",
+        "zip_sha256": "d73569fc252ec9e05295056827fd6f7557b9aaf14e08064634f17fb9f69c5a1d",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Cari barang di Cetak Label lebih cepat, perbaikan galat keyboard di Desain POP. Termasuk Pantau Galat dan Cek Barcode.",
-        "terbit": "2026-12-23 06:12:09"
+        "catatan": "Halaman Daftar Member: daftar dan perpanjang member cepat dengan no. HP. Data Customer tidak lagi menghapus hasil perpanjangan kartu.",
+        "terbit": "2026-12-23 07:52:16"
     },
-    "tanda_tangan": "H1yavl2KvuQIKGz+FhsyQxdV++np5J4jTblcGfG4igq2pc+9Ds/5gfBgFzqPvdC6O2zT74jVRcICyjhDlUdgA+6Epas9Nd8mqt/F51WO8kVyG/keqZbPYnLush3A/a/gNh9WFQ9B3lm6lVr7WAcMQIDZEU4mfW0lIfSU3iAyMVlbEkD/8Ho+xYNrEvKWCNzWPfvnSmhw+5Xk1yS22g4UDWhuD32yQK/nJiujgtXWO8OKU97RvmFFZjhlFRvKpvTWuTyjDilkWOQfufvVYEksyXAilyHzDcB5AxQt02xesIAuJsUn/tYMtmU0PGkbComCmWCly8vlpGhXTntyV4rd3A=="
+    "tanda_tangan": "Y6joM+l0C/fS0D7KTP5Ij4gvuCqav2YjXUznkymeUpR2eaH4V/pyGzJ0nQ/k2fD37gsk2LP6XYp1YXufaymkIs9MdTZh3iDsO28SQlImruXgvhTxqOtJWSHRpehOPbwA06y0pYvVZWCr0htK/hZbf+rzDTclPUGse7an2tjTSRsMyOpGFJf/+jYy96ZQLaYp2Aue6n59IBlIk18wTR6kT3DBVgBJudRv2V0sqbeU/x35tLs6qPqGwgjZ/sm/G3aHAI1XHZuCYWUfrKcGeUpvggMBILb4DPMAEmIrbxNU+g6XSyhVlXz1HPnRFUkN9nWRD3MXiRM9ICdlbzqE/PP2Rw=="
 }
