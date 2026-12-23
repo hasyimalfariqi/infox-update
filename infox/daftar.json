@@ -51,6 +51,23 @@
                 "terbit": "2026-12-22 22:55:26"
             },
             "tanda_tangan": "XO9XT2gv7Prl+DytVC3F6hsOJyNxjeUt6VwYbBsxibDApgC7ajD+kJJIkTtnUvcRWxvj0GGJ28fUZXvC0Y1CiIqpn3ZqCJX3CpGM8Uyo4/AgZdWLwC2WAQNoc34XeaYg323N1Thhc4SiovTTrgqI3/nZTBWbS+cfI5dPSU7f80qjaE8JIo7744ckNaQgXgN7klrFlWmOvaGlDr0+J3KUY2pLWQPYC1xyjb9hmADMVXvsAtr0S1hBs/UrNZ/EV/mKgFJ6+lZPnI5802Dey4rs/D9esxXzrhhtSpvx9REAj5g3WYv/lnB4UW/WTd7WV1ToN/zkDdLp7EQJuWvCZaKTIQ=="
+        },
+        {
+            "payload": {
+                "jenis": "update",
+                "paket": "infox",
+                "versi": "0.1.0.174",
+                "commit": "5d746834e634",
+                "tanggal": "2026-12-23 06:09",
+                "sha256": "53b9d253e3b457c4b50eff7e66f61569dc659f1a85051fcb79a93305fd98d20a",
+                "ukuran": 5984511,
+                "berkas": "infox-0.1.0.174-5d746834e634.ixu",
+                "zip_sha256": "c74a50f97f19b5de86276ec9a992baf3ab0d7c4aee8833b580a30535f58cda32",
+                "enkripsi": "aes-256-gcm",
+                "catatan": "Cari barang di Cetak Label lebih cepat, perbaikan galat keyboard di Desain POP. Termasuk Pantau Galat dan Cek Barcode.",
+                "terbit": "2026-12-23 06:12:09"
+            },
+            "tanda_tangan": "H1yavl2KvuQIKGz+FhsyQxdV++np5J4jTblcGfG4igq2pc+9Ds/5gfBgFzqPvdC6O2zT74jVRcICyjhDlUdgA+6Epas9Nd8mqt/F51WO8kVyG/keqZbPYnLush3A/a/gNh9WFQ9B3lm6lVr7WAcMQIDZEU4mfW0lIfSU3iAyMVlbEkD/8Ho+xYNrEvKWCNzWPfvnSmhw+5Xk1yS22g4UDWhuD32yQK/nJiujgtXWO8OKU97RvmFFZjhlFRvKpvTWuTyjDilkWOQfufvVYEksyXAilyHzDcB5AxQt02xesIAuJsUn/tYMtmU0PGkbComCmWCly8vlpGhXTntyV4rd3A=="
         }
     ]
 }
