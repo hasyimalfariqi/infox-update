@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.185",
-        "commit": "095c74c0f068",
-        "tanggal": "2026-12-24 10:11",
-        "sha256": "cfd9263b6b86906d0edfcca7e28aae00602bae05a7b50924e50ad999c2128e25",
-        "ukuran": 5997994,
-        "berkas": "infox-0.1.0.185-095c74c0f068.ixu",
-        "zip_sha256": "5ffb5dca2db8e0478bb8da8b0fde63bfffd35f2c1afadb7151c5453ceb2ca16d",
+        "versi": "0.1.0.192",
+        "commit": "357f039b3ca2",
+        "tanggal": "2026-12-24 11:16",
+        "sha256": "33913d9d5b305aa955f7cddf6d98d31aaec63abce74f1dc1c0001010ec07dfd9",
+        "ukuran": 6023128,
+        "berkas": "infox-0.1.0.192-357f039b3ca2.ixu",
+        "zip_sha256": "66109dfd4733f9980cf0d77e6cb7c695406765d08916bfcbee1cea35ae1b3281",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Jurnal Kasir: cari nominal belanja, kartu, donasi, dan tunai, serta tampilkan hanya jenis transaksi tertentu. PDF dan Excel ikut saringan.",
-        "terbit": "2026-12-24 10:14:08"
+        "catatan": "Laporan Pembelian baru: ringkasan, rincian per faktur, supplier, barang, dan departemen, perubahan harga beli, retur, daftar yang perlu dicek, cetak PDF, Excel, dan LX. Posting kasir selesai tanpa menunggu kiriman GrayLite, kiriman berjalan di latar. Faktur pembelian memuat kolom kode barang. Judul cetakan LX lebih besar.",
+        "terbit": "2026-12-24 11:52:12"
     },
-    "tanda_tangan": "AwVYfc2fuQl7TGLrtUUmBgnlfWSHhAtc9dSnJWqga458eC6ziNAKiWRTJNkbFCrcpUFG2i+xS5H1XvSAy6+RXTGaEHnO+rbsJI0HXq2Nd6wQARzW0q/Dn8OTlJO7UzVdK/Gha+n5Q1BhqlS5FIT7DlkrK40inBhguG2cNYKEeoDx3ptdERjYyY5pDql2fEfvvEkdGSUPRsfmMJe5ThsJ1p5VF6yMv+Rf8hH+cvO3R+++Gq+DwHn6wPJVtMZw+Yd1xBnmkWGtZQnvOVlkB80wtVKbAHgep3Xqy/2bYKVY5IIqJ2SnavGSDnbvlcSH2ssfDI+X84dm/DlrCT0Y0ulSOQ=="
+    "tanda_tangan": "c3+kexf86uDgt3hS05ir7pSPB+Tbuj1+N+kLg5RVKADBYrY10J7ZV4BMJkgMhetxlvK6NzgEK8fWWbUAg0jbMKGlBJr8Alb8Kq5YqlX42s286JFF+SA3/Itay9890V/ESpz64XCSNfJEwKi2CCrlXCJvVHLTj4sE2TTM/u6mlw8IIKwgQ4L/KAtSaq6Xl3RhM4nCXP3dia4U08ytxx2f5ch3ZKbTXSzFvEWeKZ6VyylC64sQK4DadvN+7Lco5WayuzXElE/4lnKQXCWdjVeLnK6hWdlMfwJ7qd2u/F8dmeNYg286YnjX9Wc6btj9uhVxpwE3Cn/RNIzu39zy1LJFNA=="
 }
