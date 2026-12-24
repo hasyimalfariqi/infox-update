@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.183",
-        "commit": "5ea4449b320e",
-        "tanggal": "2026-12-24 08:13",
-        "sha256": "1a80fe2e28236b2f8455b02f81c4c4a8f6d7ac91c150aa82c93a759485a09b2d",
-        "ukuran": 5994920,
-        "berkas": "infox-0.1.0.183-5ea4449b320e.ixu",
-        "zip_sha256": "215df4865abeee0eabf78ff217f575b1b3261a964a6cea823182dee310cdcd9b",
+        "versi": "0.1.0.185",
+        "commit": "095c74c0f068",
+        "tanggal": "2026-12-24 10:11",
+        "sha256": "cfd9263b6b86906d0edfcca7e28aae00602bae05a7b50924e50ad999c2128e25",
+        "ukuran": 5997994,
+        "berkas": "infox-0.1.0.185-095c74c0f068.ixu",
+        "zip_sha256": "5ffb5dca2db8e0478bb8da8b0fde63bfffd35f2c1afadb7151c5453ceb2ca16d",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Voucher Belanja dan rekap pemakaiannya di Utility Kasir. Draf faktur aman saat jaringan putus.",
-        "terbit": "2026-12-24 10:04:58"
+        "catatan": "Jurnal Kasir: cari nominal belanja, kartu, donasi, dan tunai, serta tampilkan hanya jenis transaksi tertentu. PDF dan Excel ikut saringan.",
+        "terbit": "2026-12-24 10:14:08"
     },
-    "tanda_tangan": "NI1mTocfAecGdjGVlGDRY03LBm+6pt5u5l7aNJVlBMvrbr79qjF0eodRStR2qXbKqssDyUW565q2eagDJC4kmwLpPQsyJVlJKZEXpGTRJpWhcPX8OMLpp65eAo/9nxHMHidjrL/gMptFSsNwKY4s4HIz1zkZ10B4bEcIemW5wq7DBasU0vUWbgy998XZlokFGXeSOtPWuTy+M/vBgg03e/q8dcXUh0ovuMNs3NowEEiRKEfSWKKcqvEMNK9nXE9iKMqZWAF9CJbzqbp52+IHPq/GZ/aWlHn/Q2jsXEfkKTNIXBbb6vk9aPptMkzsnm1xn5LeIeXLlC2twJexOfqLmw=="
+    "tanda_tangan": "AwVYfc2fuQl7TGLrtUUmBgnlfWSHhAtc9dSnJWqga458eC6ziNAKiWRTJNkbFCrcpUFG2i+xS5H1XvSAy6+RXTGaEHnO+rbsJI0HXq2Nd6wQARzW0q/Dn8OTlJO7UzVdK/Gha+n5Q1BhqlS5FIT7DlkrK40inBhguG2cNYKEeoDx3ptdERjYyY5pDql2fEfvvEkdGSUPRsfmMJe5ThsJ1p5VF6yMv+Rf8hH+cvO3R+++Gq+DwHn6wPJVtMZw+Yd1xBnmkWGtZQnvOVlkB80wtVKbAHgep3Xqy/2bYKVY5IIqJ2SnavGSDnbvlcSH2ssfDI+X84dm/DlrCT0Y0ulSOQ=="
 }
