@@ -136,6 +136,23 @@
                 "terbit": "2026-12-24 11:52:12"
             },
             "tanda_tangan": "c3+kexf86uDgt3hS05ir7pSPB+Tbuj1+N+kLg5RVKADBYrY10J7ZV4BMJkgMhetxlvK6NzgEK8fWWbUAg0jbMKGlBJr8Alb8Kq5YqlX42s286JFF+SA3/Itay9890V/ESpz64XCSNfJEwKi2CCrlXCJvVHLTj4sE2TTM/u6mlw8IIKwgQ4L/KAtSaq6Xl3RhM4nCXP3dia4U08ytxx2f5ch3ZKbTXSzFvEWeKZ6VyylC64sQK4DadvN+7Lco5WayuzXElE/4lnKQXCWdjVeLnK6hWdlMfwJ7qd2u/F8dmeNYg286YnjX9Wc6btj9uhVxpwE3Cn/RNIzu39zy1LJFNA=="
+        },
+        {
+            "payload": {
+                "jenis": "update",
+                "paket": "infox",
+                "versi": "0.1.0.218",
+                "commit": "dd0d3c8110e9",
+                "tanggal": "2026-12-26 15:45",
+                "sha256": "01784f7e5d2269781df5c1711b588528fc95ac15493d1544fa6d39900e09f4af",
+                "ukuran": 6092260,
+                "berkas": "infox-0.1.0.218-dd0d3c8110e9.ixu",
+                "zip_sha256": "2a1b61b2e3222a5d41d6ec7b6b8c1d7bf24bb3500fe322bed2c299817c94b565",
+                "enkripsi": "aes-256-gcm",
+                "catatan": "Posting kasir ditahan bila data kasa belum lengkap. Poin member: filter dan setelan massal. Kode customer 13 angka, kolom dilebarkan lewat Cek database. Server lain di Pengaturan: stok, member, poin, dan samakan barang antar toko, semuanya mati sampai dinyalakan di tiap toko. Menu Poin Antar Toko.",
+                "terbit": "2026-12-26 16:02:31"
+            },
+            "tanda_tangan": "kD8pWkp9LKmL6Px7oTnY7dAGP5aztEpbPyewhN698XAMuPzlgELSRFJ7hrRD9jW5YS569fbKQvuetp8Ur2XgKcIvuGrPiQ3zXP+xjgpc/dHFBSt+oRtGnOHz8lQv1E2SS7p8e+L2kk5dsF1qYG4D1pJeOjomwnJ4/j3fvyMQ11yfcKnRLYM2rdyPSQB27cSdiKKCCP8qJv3tyP449J2lQk+b9U+3Bdnw+tO8KFZS+0FWCIXOLzj1w/HmxhuaMRaAQZaxGU0btAtu+v4FJCA9oAIvwEEzZWgd14s0SNbEFXJwqXXOyDO9zdTT/Z7iK+0KF08PC3TIvlhnm/btjAvPug=="
         }
     ]
 }
