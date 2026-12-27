@@ -221,6 +221,23 @@
                 "terbit": "2026-12-27 12:21:32"
             },
             "tanda_tangan": "LaXYheA7o6LKz973sHMb7g7B1XSq1jGErVSymL7kuUEQnpCqsUpE7qgZqB3sxP8l1WPgQ4TEZM7MKwW8VE+DDdrG1wRl1k29Sht0uCimpSZFO4Qsep1PGwZjWkCyJFpLLNZwupPXiDY1gMuT+gZMLcVSaODYwWFFs44x5TzSuK9Xqk76WCqvX1a82syoooirCfIFT4I3dpBMAy/07BpNW65nARuA7uM+Ew1CHO6xRBJGoGq8unVjeepfvl8I/dfpiWFu24MZPoh6EnlN0/fqn+R2vnGq5he7wxuE4Do+JCmfQ8rjOtM1tpzaVyKRRTBW1xvMCqOQ4ZlxfktniCFDfA=="
+        },
+        {
+            "payload": {
+                "jenis": "update",
+                "paket": "infox",
+                "versi": "0.1.0.239",
+                "commit": "7bb88f6094de",
+                "tanggal": "2026-12-27 21:19",
+                "sha256": "933ab1cd945f430a3e504961be46ae03e2cca1b0ed3389d3b6c967c5f6f64b11",
+                "ukuran": 6153759,
+                "berkas": "infox-0.1.0.239-7bb88f6094de.ixu",
+                "zip_sha256": "054ca2594311bdb50815bd7c73599bcd797400b6d5e1f00efae1a7a757a5553a",
+                "enkripsi": "aes-256-gcm",
+                "catatan": "Kunci login dihitung di server: 5 kali salah sandi dikunci 1, 5, lalu 15 menit. Persiapan tablet kasir FoxPOS Mobile.",
+                "terbit": "2026-12-27 21:33:57"
+            },
+            "tanda_tangan": "gK1fobOsUZ/V/VkqmlgMGd4hJN5l4aHDjOZsEFsOrLWbS0NjT0A4uAnKfXbsT8IjNON8tHpTlgrPf59JPgp0z4qAa0+7PoIxZF31BkJjLhqDJ6pEfAvcEjwDih+VdI7Fb6arKf8sjklYkEu1fFZ8/MOvhGa1ebnTLvP+SG51U51/yQ9tIxpjs3O/hiAQjApM5v8OrJQqhrFT2X/1WGdBLa7gkJTy5e6BgRpCqsMLydaTsk9py8Hct9YcioWSeG9C9/EcdQmxlu4a6ZCuNDl7x8b44ulud0FN0iRLHSEYPyXRzM2rPcOhs3Q5v7U0IOnxIpyOi0vyxoq3P+odNyWZpg=="
         }
     ]
 }
