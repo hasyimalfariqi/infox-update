@@ -187,6 +187,23 @@
                 "terbit": "2026-12-27 04:43:32"
             },
             "tanda_tangan": "fbo3rYhzmwXHttcmJFUazL6jgpwtbMB823DzxncvS/lGYlXhebefrZG0t7IpTXpyrJrHC5VX2MsTxJ0JLVJqIcZ48yvCUUUiFjXUzBpNFUz6aC9NsaTQ3MzotjLvQY0VLxbGDW7uOZ5khi+CN/2mXUVA+utiirvAs6gDt7zkseSDVugmHafb3z+grMC1q5DzcW+gw2dLInDLUM9cgVkqHeLvvThKSUfwQdHl6JOGhtq5CobRAgaBZxL85dtYldKnAmfVe6WRyccaFr98V2KxelPgBnMPXAy8MPFpmJgYKwTAQas03uR0jNcIey5RrYgEFBSY+PgXaYuaIB9iLSrMog=="
+        },
+        {
+            "payload": {
+                "jenis": "update",
+                "paket": "infox",
+                "versi": "0.1.0.226",
+                "commit": "c8707e673c32",
+                "tanggal": "2026-12-27 10:20",
+                "sha256": "8f49182b6cb6f8e0b802028621811487f9135ecc67fc77448fb6485f70ab5fa9",
+                "ukuran": 6126662,
+                "berkas": "infox-0.1.0.226-c8707e673c32.ixu",
+                "zip_sha256": "4f1dc7730c1ae0e718c326fb098405802e91c572a20f4065c9bb729a83823b9e",
+                "enkripsi": "aes-256-gcm",
+                "catatan": "Stok paket dihitung dari isinya dan tidak ada mutasi balik saat posting. Surat jalan dan invoice resmi di Penjualan Barang. Kolom dan ubah donasi di Jurnal Kasir. Label barcode mencetak barcode, bukan kode.",
+                "terbit": "2026-12-27 11:38:57"
+            },
+            "tanda_tangan": "VazKNgLCMC5hO4WjCxKhuj+GOkAoH+eu8lJg4k605fwLYooI98u0XWjdq2hf4sHe+5d0XwxaPBjI35bmA+WjMqhKu60wpvKyJSESpB0z45VRbvprDBT/O1vFAgHO0WgSXQ3b84kbudXea4V00hb5z7JUdtwJH2uEBqhb5gWMkMvLm+uT+dUdx3wHdQxcLFAFv+KJguaAcbjy1eMSeVWGSufWMdRzl5EwZy+aDHim2Gp6Vy3CNXmsc4VqRu+CmwyCohVz9Cnt4ij+QF+4LL+SCUx7wHkZe0aOf7TtsPm/RCagrdEuzy83Joxl/P1dqEkrD2ZYC8XufcFDH6R69Svdcw=="
         }
     ]
 }
