@@ -204,6 +204,23 @@
                 "terbit": "2026-12-27 11:38:57"
             },
             "tanda_tangan": "VazKNgLCMC5hO4WjCxKhuj+GOkAoH+eu8lJg4k605fwLYooI98u0XWjdq2hf4sHe+5d0XwxaPBjI35bmA+WjMqhKu60wpvKyJSESpB0z45VRbvprDBT/O1vFAgHO0WgSXQ3b84kbudXea4V00hb5z7JUdtwJH2uEBqhb5gWMkMvLm+uT+dUdx3wHdQxcLFAFv+KJguaAcbjy1eMSeVWGSufWMdRzl5EwZy+aDHim2Gp6Vy3CNXmsc4VqRu+CmwyCohVz9Cnt4ij+QF+4LL+SCUx7wHkZe0aOf7TtsPm/RCagrdEuzy83Joxl/P1dqEkrD2ZYC8XufcFDH6R69Svdcw=="
+        },
+        {
+            "payload": {
+                "jenis": "update",
+                "paket": "infox",
+                "versi": "0.1.0.235",
+                "commit": "47e2cf188fe5",
+                "tanggal": "2026-12-27 12:12",
+                "sha256": "3cfc2adccf5dab4801a387fe492e01a0e7e72b483c8173bddd029de29ebcc11f",
+                "ukuran": 6131531,
+                "berkas": "infox-0.1.0.235-47e2cf188fe5.ixu",
+                "zip_sha256": "bc0d1058e91c0883d97347e486482f09914a65960fc10508c1484ecb461ea92a",
+                "enkripsi": "aes-256-gcm",
+                "catatan": "Menu Pantau Kasa (Utility, Utility Kasir): lihat kasa FoxPOS yang online atau offline, kasir yang masuk, versi, struk yang belum ditutup, dan setelannya. Perlu FoxPOS 0.5.1.",
+                "terbit": "2026-12-27 12:21:32"
+            },
+            "tanda_tangan": "LaXYheA7o6LKz973sHMb7g7B1XSq1jGErVSymL7kuUEQnpCqsUpE7qgZqB3sxP8l1WPgQ4TEZM7MKwW8VE+DDdrG1wRl1k29Sht0uCimpSZFO4Qsep1PGwZjWkCyJFpLLNZwupPXiDY1gMuT+gZMLcVSaODYwWFFs44x5TzSuK9Xqk76WCqvX1a82syoooirCfIFT4I3dpBMAy/07BpNW65nARuA7uM+Ew1CHO6xRBJGoGq8unVjeepfvl8I/dfpiWFu24MZPoh6EnlN0/fqn+R2vnGq5he7wxuE4Do+JCmfQ8rjOtM1tpzaVyKRRTBW1xvMCqOQ4ZlxfktniCFDfA=="
         }
     ]
 }
