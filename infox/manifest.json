@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.218",
-        "commit": "dd0d3c8110e9",
-        "tanggal": "2026-12-26 15:45",
-        "sha256": "01784f7e5d2269781df5c1711b588528fc95ac15493d1544fa6d39900e09f4af",
-        "ukuran": 6092260,
-        "berkas": "infox-0.1.0.218-dd0d3c8110e9.ixu",
-        "zip_sha256": "2a1b61b2e3222a5d41d6ec7b6b8c1d7bf24bb3500fe322bed2c299817c94b565",
+        "versi": "0.1.0.221",
+        "commit": "a614d6dce9e2",
+        "tanggal": "2026-12-27 03:47",
+        "sha256": "2055e8afdbc6aa394d8846e34a70a4c3eaf66bea5439a838f938311e0426f92d",
+        "ukuran": 6094568,
+        "berkas": "infox-0.1.0.221-a614d6dce9e2.ixu",
+        "zip_sha256": "633b05c6437575b4d7f12bf816b18d5a35122d1a66dfb3d5dea88e8033116c38",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Posting kasir ditahan bila data kasa belum lengkap. Poin member: filter dan setelan massal. Kode customer 13 angka, kolom dilebarkan lewat Cek database. Server lain di Pengaturan: stok, member, poin, dan samakan barang antar toko, semuanya mati sampai dinyalakan di tiap toko. Menu Poin Antar Toko.",
-        "terbit": "2026-12-26 16:02:31"
+        "catatan": "Kalkulator berlaku untuk semua kolom angka di Master Barang (F6) dan Pembelian (F8), hasilnya masuk ke kolom tempat tombol ditekan. Salin barang antar account menolak barang berpajak 4 selama pajak 4 dimatikan.",
+        "terbit": "2026-12-27 03:53:12"
     },
-    "tanda_tangan": "kD8pWkp9LKmL6Px7oTnY7dAGP5aztEpbPyewhN698XAMuPzlgELSRFJ7hrRD9jW5YS569fbKQvuetp8Ur2XgKcIvuGrPiQ3zXP+xjgpc/dHFBSt+oRtGnOHz8lQv1E2SS7p8e+L2kk5dsF1qYG4D1pJeOjomwnJ4/j3fvyMQ11yfcKnRLYM2rdyPSQB27cSdiKKCCP8qJv3tyP449J2lQk+b9U+3Bdnw+tO8KFZS+0FWCIXOLzj1w/HmxhuaMRaAQZaxGU0btAtu+v4FJCA9oAIvwEEzZWgd14s0SNbEFXJwqXXOyDO9zdTT/Z7iK+0KF08PC3TIvlhnm/btjAvPug=="
+    "tanda_tangan": "P7ACsb70Y6huAjDGFqzjfiCa648lNaVpZ9OAzqJ130tmtuFVeuyZc9siCL2vd8/e9+9CiyBAPztASGwWXeGn+07RUfPwvYo9jChWI6xjwRAA2F0xk2SO86ALeHBS81MbDvgNvwqi/Rlq56LTtc9d705crgSk49OcLyTX6aMam8K2VXNTs+zoqSP8AxfpJfF/XChpfogFfhXXczrrZtSPBdyUCSLoSau9H/x0Bs5Emrtm9RaaQJRhlEibbjl+OXhGv+LLaamcFUgrGc7apWnELv/AfJyuV4Fk0k9qZumK7+Yj5c5Rl9vsC0eKToy1q7AxyIOZyFdqZiHZIc/63Q42Gw=="
 }
