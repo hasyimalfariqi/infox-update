@@ -2,5 +2,5 @@
 
 Rilis inFox untuk update lewat internet. Paket terenkripsi (`.ixu`) dan manifest bertanda tangan, hanya bisa dipakai inFox.
 
-- `infox/manifest.json`: versi terbaru 0.1.0.239, commit 7bb88f6094de
+- `infox/manifest.json`: versi terbaru 0.1.0.245, commit ed1882f1b42d
 - `infox/daftar.json`: daftar rilis

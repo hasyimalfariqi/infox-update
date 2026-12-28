@@ -238,6 +238,23 @@
                 "terbit": "2026-12-27 21:33:57"
             },
             "tanda_tangan": "gK1fobOsUZ/V/VkqmlgMGd4hJN5l4aHDjOZsEFsOrLWbS0NjT0A4uAnKfXbsT8IjNON8tHpTlgrPf59JPgp0z4qAa0+7PoIxZF31BkJjLhqDJ6pEfAvcEjwDih+VdI7Fb6arKf8sjklYkEu1fFZ8/MOvhGa1ebnTLvP+SG51U51/yQ9tIxpjs3O/hiAQjApM5v8OrJQqhrFT2X/1WGdBLa7gkJTy5e6BgRpCqsMLydaTsk9py8Hct9YcioWSeG9C9/EcdQmxlu4a6ZCuNDl7x8b44ulud0FN0iRLHSEYPyXRzM2rPcOhs3Q5v7U0IOnxIpyOi0vyxoq3P+odNyWZpg=="
+        },
+        {
+            "payload": {
+                "jenis": "update",
+                "paket": "infox",
+                "versi": "0.1.0.245",
+                "commit": "ed1882f1b42d",
+                "tanggal": "2026-12-28 08:22",
+                "sha256": "77b6a061572c366fbcbfc94970dbdcf8de594a5da3106ea2d67565b646c5bcca",
+                "ukuran": 6180270,
+                "berkas": "infox-0.1.0.245-ed1882f1b42d.ixu",
+                "zip_sha256": "28851441e4d76f89921136bd68befc62458020b58d9b580deb158db9fa4af5e6",
+                "enkripsi": "aes-256-gcm",
+                "catatan": "Promo per barang bisa dikerjakan dengan keyboard (F2 ubah), promo yang sudah selesai diganti otomatis. Cek Barcode menampilkan harga lengkap dan stok. Komposisi paket dengan disc bisa disimpan. Sisa Kasir Online dan preset hak user.",
+                "terbit": "2026-12-28 08:28:26"
+            },
+            "tanda_tangan": "hWqbU2zhCtJ6rPzD680yq4tKyFt/v1C7iwQ+Bdm6ncoGxNBPLyO+uuzefC0MLYYOH6fBA44eSIFYZS9P2TY6TuEek6xARGpHvZmPFb0lFSEv5feYycY3PTifRCEdcifDoB7fnryXqzn1s4xqZM8Vqwo8rN+BBV0d24q3kmL9uceOtkmrlWN9kvIScrwj5l7YLOS80Z1g5jPx/WG2UnFTta5IWDvpCM2gVyJnnPdZXzuMn4rY2u5Fi9XCd28EY68oE+1M5NemODg7KSsi9cS4pFwTiF7htW7D1wPi4siKHaIZcTYhIIwNnZZSX9w8tPIXflXQyH+LuXIkRXU95TZTEA=="
         }
     ]
 }
