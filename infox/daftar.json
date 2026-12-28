@@ -255,6 +255,23 @@
                 "terbit": "2026-12-28 08:28:26"
             },
             "tanda_tangan": "hWqbU2zhCtJ6rPzD680yq4tKyFt/v1C7iwQ+Bdm6ncoGxNBPLyO+uuzefC0MLYYOH6fBA44eSIFYZS9P2TY6TuEek6xARGpHvZmPFb0lFSEv5feYycY3PTifRCEdcifDoB7fnryXqzn1s4xqZM8Vqwo8rN+BBV0d24q3kmL9uceOtkmrlWN9kvIScrwj5l7YLOS80Z1g5jPx/WG2UnFTta5IWDvpCM2gVyJnnPdZXzuMn4rY2u5Fi9XCd28EY68oE+1M5NemODg7KSsi9cS4pFwTiF7htW7D1wPi4siKHaIZcTYhIIwNnZZSX9w8tPIXflXQyH+LuXIkRXU95TZTEA=="
+        },
+        {
+            "payload": {
+                "jenis": "update",
+                "paket": "infox",
+                "versi": "0.1.0.250",
+                "commit": "cf51c6622505",
+                "tanggal": "2026-12-28 14:02",
+                "sha256": "9c5bf29e4e7c2f053ef34cfc8a189251a3a6b646c9f415b853140d8f43c8ed60",
+                "ukuran": 6282482,
+                "berkas": "infox-0.1.0.250-cf51c6622505.ixu",
+                "zip_sha256": "66aa6650577234c0323b52bc998fec1ebb2b2683da2ee44ba84bcf158dbeb998",
+                "enkripsi": "aes-256-gcm",
+                "catatan": "Dua belas laporan baru. Promo per barang bisa diimpor dari Excel, formatnya bisa diunduh. Departemen dan artikel bisa diketik di semua halaman.",
+                "terbit": "2026-12-28 14:12:33"
+            },
+            "tanda_tangan": "ovkMwXUzrwBMzGGtfsaWOOH/NyD0/3QsTpHVOUbFNihaI/YoZWb2KUbh7Yi1pWNw7NDnqruTgTsnYSqimR7rfFu06vR7+YWMw6W26vkD3ZWi1GaGEKL3n8Rk9Y8B2QBxZp7L7lgzOK4P8HebcR+7P+9Inn/2TFJU695rK+uUpe7zkb4nkX3dW3bZQUOPHD8bhBRjWFKecVaU/v77+ctqxvJ4+HMolP+KBCktBuhwtAgP3wdM4zmdFQGI01Bwex5R+eUVqgKb/vp2g0ycGkpHkyayXKYT8dNI0fVQAp15Wx98cTVt6ooe39FCmxtqr5eBaojIUDvcHeDHyQ2K6rtzYA=="
         }
     ]
 }
