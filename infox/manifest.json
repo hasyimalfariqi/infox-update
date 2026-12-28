@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.250",
-        "commit": "cf51c6622505",
-        "tanggal": "2026-12-28 14:02",
-        "sha256": "9c5bf29e4e7c2f053ef34cfc8a189251a3a6b646c9f415b853140d8f43c8ed60",
-        "ukuran": 6282482,
-        "berkas": "infox-0.1.0.250-cf51c6622505.ixu",
-        "zip_sha256": "66aa6650577234c0323b52bc998fec1ebb2b2683da2ee44ba84bcf158dbeb998",
+        "versi": "0.1.0.253",
+        "commit": "ac08e8d7fe39",
+        "tanggal": "2026-12-28 15:31",
+        "sha256": "ae8ac56c66932bada08385a6b72b8b047035e3aca1ba87dd8b3df5eba84396b5",
+        "ukuran": 6289353,
+        "berkas": "infox-0.1.0.253-ac08e8d7fe39.ixu",
+        "zip_sha256": "2292de57cb30ff3f20e5f07bdbe452affe35889128bbdcc4588c79db0903cd3c",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Dua belas laporan baru. Promo per barang bisa diimpor dari Excel, formatnya bisa diunduh. Departemen dan artikel bisa diketik di semua halaman.",
-        "terbit": "2026-12-28 14:12:33"
+        "catatan": "Cetak harian di Utility Kasir: rekap jual kasir, transaksi bank, dan customer traffic sekali cetak. Filter grup dan range departemen di semua laporan barang.",
+        "terbit": "2026-12-28 15:34:42"
     },
-    "tanda_tangan": "ovkMwXUzrwBMzGGtfsaWOOH/NyD0/3QsTpHVOUbFNihaI/YoZWb2KUbh7Yi1pWNw7NDnqruTgTsnYSqimR7rfFu06vR7+YWMw6W26vkD3ZWi1GaGEKL3n8Rk9Y8B2QBxZp7L7lgzOK4P8HebcR+7P+9Inn/2TFJU695rK+uUpe7zkb4nkX3dW3bZQUOPHD8bhBRjWFKecVaU/v77+ctqxvJ4+HMolP+KBCktBuhwtAgP3wdM4zmdFQGI01Bwex5R+eUVqgKb/vp2g0ycGkpHkyayXKYT8dNI0fVQAp15Wx98cTVt6ooe39FCmxtqr5eBaojIUDvcHeDHyQ2K6rtzYA=="
+    "tanda_tangan": "Dt8eVITGSScDtblIjirGqITFnWcVh5MxVraFP4ua4yHBxf7HXBkp/mWBjKhkzTIK2M9WYvqVb8Hf0/NL9IyVWfmNS8iRnGjKy5bI3EC6PRw2rcXQF0UnXu/3rLSfxFFBWbdnU47iSxiFnADE/zypXtAnRuGCfzzyHmVsjrmOwn6CgCSkIw85tNyzgRP29AzMMv4q3wJZcDQEEa8HLpsyJjMsWdcNnLbQc3p7b/fF8bwQVGrwjs86dQpuxUjXxqNe5MYsSqlO64sXPz3LhSGo9LIhL63lXH8ZXBd4jnr0kbvkdK8+v65iLrhj1fqkBwofQ/yYJspPI4Ajj0ct6qOCKw=="
 }
