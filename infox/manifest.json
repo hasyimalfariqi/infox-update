@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.256",
-        "commit": "37694f280f01",
-        "tanggal": "2026-12-29 11:34",
-        "sha256": "2c4548c3ff418bd528afcfc1f9f38ea5c7d5ed350b4208e3da94c5c5352f29d6",
-        "ukuran": 6344690,
-        "berkas": "infox-0.1.0.256-37694f280f01.ixu",
-        "zip_sha256": "f28a5b9ccd740a5ef2d0a4ea64e94fa78fd53a75c14567f505fef89d11372ec7",
+        "versi": "0.1.0.259",
+        "commit": "2ca54ad7a1be",
+        "tanggal": "2026-12-29 22:36",
+        "sha256": "08baea623e0a9594ae81e29a2ce9343b87efebd2e7d4e4845dd5714352de7868",
+        "ukuran": 6349248,
+        "berkas": "infox-0.1.0.259-2ca54ad7a1be.ixu",
+        "zip_sha256": "5b25a770c7cc71056612cb3ff1a8a0bddb1ec279d5b2707171d85a500f53912b",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Cetak laporan berbentuk tabel standar yang hemat kertas, kolom yang dicetak bisa dipilih (tombol Atur). Laporan Ranking Jual. Halaman Custom Sale Out. Purchase Order: order per supplier (F8) dengan saran, stok minimum otomatis, dan riwayat jual, beli, retur, mutasi. Tombol Verifikasi GrayLite menunjukkan barang yang selisih. Filter diringkas satu baris supaya tabel lebih tinggi. Cetak harian bisa pilih bagian. Batal posting kasir bisa sekaligus void di GrayLite.",
-        "terbit": "2026-12-29 11:44:54"
+        "catatan": "Order per supplier: tambah barang yang terdaftar di supplier lain (Ins) dan rentang departemen (F9). Perbaikan kotak supplier, departemen, dan artikel di bilah filter yang tidak bisa diketik.",
+        "terbit": "2026-12-29 22:39:20"
     },
-    "tanda_tangan": "mVw0JbB+wMNlRxfXYF7xO4N09YKy1Z83cbvMvoHMxi5YFA9g1rxM1Br3l16Pt096nH7OPkFVZfiJrlSfaelUqrae6wGzMK0tgPrkJ2ZuU6FmMdAnwrWg3QiW5DgAOEq/GGdL7/66mkRwbTB3fc0Vu84prKZgGc4oPPSAiz2lBiLyHQevqHJcgteacWOcNwS7f8cy7iXFUW8zOMPCAoUdCBnv8hqrz9aHZRHVDTpgGyFC6VqD6soz+lOha7mOl2fGl1TpXkQ+5xrdiwOWqGMUFA8tXJXe1t2uabSWGro2z4fWdijBs/FxS1ksQNZZ2n2Nt7RdKzdnXgbMf/x1N6joAg=="
+    "tanda_tangan": "CuGP7NNkr8Iu6a8zj2OS2vwpF93KuQ43avG4zFVx+vC5q+UMzQluFyNyqLetilAgpGw4pEzReZN8hJmnSEdXnhjq/SaxmXfVSxIx1qrUJQOFH/LxzjTBB3nCGatqNv4QKBMwX8fdXRibrskStsVfoadYvg9ZOr7pmy/9s9AaVPm3o+eK08XVxN88eRlNj+Nhac2GoqGl/yXBZUGw61x4L3xpSs01bg9Awr1Cin5OpRydCGEqRUWbwbpVOqbzfJayZyFf5bHg8amryaaAhF8/I5jO0y7DXM2/NlNXHxQeCcLN71IUAh0xaiacKnS+Wsx2f6k/7pvQPgEEIOj+fSsktw=="
 }
