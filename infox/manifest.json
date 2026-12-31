@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.261",
-        "commit": "65189c384724",
-        "tanggal": "2026-12-29 23:03",
-        "sha256": "9343ed5267ccd69d48be89db1b3385af430598216d7d82b9c23151031d7b976a",
-        "ukuran": 6352336,
-        "berkas": "infox-0.1.0.261-65189c384724.ixu",
-        "zip_sha256": "df012740ceebc51723e0360dc91f2f0904d68e941fbc659216c40af727c20f35",
+        "versi": "0.1.0.265",
+        "commit": "4368ac297ebb",
+        "tanggal": "2026-12-31 12:16",
+        "sha256": "9d192a8a3b50c736f8ea07ad04e9a144096d88532dbb2ea3b01db10386c157fc",
+        "ukuran": 6360910,
+        "berkas": "infox-0.1.0.265-4368ac297ebb.ixu",
+        "zip_sha256": "abd93acd8e414396f0c4780ae3207303a54aca7ecef45a057406ac0132291481",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Tablet kasir (FoxPOS Mobile) sekarang mengikuti lisensi inFox. Lisensi yang belum memuat tablet kasir: tablet ditolak, struknya menunggu di tablet sampai lisensi diperbarui. Trial tetap termasuk. Pengaturan, Data kasir: folder DBF yang salah ketik, milik toko lain, atau tidak bisa ditulis ditahan saat Simpan.",
-        "terbit": "2026-12-29 23:10:07"
+        "catatan": "Laporan baru Saldo Stock per Tanggal: stok, HPP, dan nilai persediaan pada tanggal yang sudah lewat, per barang, departemen, supplier, dan grup. Pembelian: sesudah barang disimpan, daftar cari barang terbuka lagi dengan kata yang sama di barang berikutnya, jadi nama barang cukup diketik sekali.",
+        "terbit": "2026-12-31 12:17:41"
     },
-    "tanda_tangan": "XgsgkfiHLeydE2XaFCsCE046viSFT2pyObVClQEIeOwBXKyLI/GAVvuTiVr5vtwIwuMLG/1tdArLCA3ROts0oBwCKbUDyWVw0XCoFsw5E1EfMtASrnBH0NSNbWuX3bv9+38FX7I8I/vzEmxdWNufx0NpVsLM54Y9069Y53MJ47NGotAEEd98w4hOPXNp65V5QNRCZMC2mN737oW0/pdo0KyopwIHEeEjLeqs3rmMoO9UeqrUXYFAYM6Ttru+or1AqKNr+9pvCwWUFuiKRLZcL57uf6nVoNwjWjwlYuopwAgSfj0B2tNugzjZsRiUgNBg20Lmv/zfr2jZBE2zwp2Eeg=="
+    "tanda_tangan": "SDv2FrGfSTUzgdiTJOaniB4yhda9j0TlV/3QnX6dzWfoqTfdJtsoglYrMydbv/ZmJAikf4ZKyCzsjNwAVOMFWg+fjHDG57cpolJjBedAo+8uou9FXuWDEYztetlf71rBwIkd5+oj/2HYmfGodmbpas0WJhrKvprfVHRG23OO+RLvjy1zroymoLrH62dcWtH35/qrZADYme+R8btoV7xWfPylA9jGNLcZqtpUccZ3NEHrAeqoRZuCXr9rU6Q3Zx4FK3sJD8pk0iKazu/knWiZMZ+zq12duPlmjO1UFfWYFGModouqjBh2h7eFkCx1CZBWZSA4v+ugU3mGjbXyGpT1Jw=="
 }
