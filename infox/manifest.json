@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.265",
-        "commit": "4368ac297ebb",
-        "tanggal": "2026-12-31 12:16",
-        "sha256": "9d192a8a3b50c736f8ea07ad04e9a144096d88532dbb2ea3b01db10386c157fc",
-        "ukuran": 6360910,
-        "berkas": "infox-0.1.0.265-4368ac297ebb.ixu",
-        "zip_sha256": "abd93acd8e414396f0c4780ae3207303a54aca7ecef45a057406ac0132291481",
+        "versi": "0.1.0.266",
+        "commit": "ecd96deee818",
+        "tanggal": "2027-01-01 02:46",
+        "sha256": "c02544d195260a8d236205a3a456ccd7e3b64e28067864058ccd39c21695436e",
+        "ukuran": 6369583,
+        "berkas": "infox-0.1.0.266-ecd96deee818.ixu",
+        "zip_sha256": "baed207d367a898610153102e50105ca6a4597a3ec3e6bbf35c3550dceae52ef",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Laporan baru Saldo Stock per Tanggal: stok, HPP, dan nilai persediaan pada tanggal yang sudah lewat, per barang, departemen, supplier, dan grup. Pembelian: sesudah barang disimpan, daftar cari barang terbuka lagi dengan kata yang sama di barang berikutnya, jadi nama barang cukup diketik sekali.",
-        "terbit": "2026-12-31 12:17:41"
+        "catatan": "Custom Sale Out: barang bisa diambil dari No. Promo, dari yang terjual atau dari daftar barang promo. Qty, harga, potongan, dan keterangan bisa diubah di tabel. Nilai stok tidak ikut tercetak.",
+        "terbit": "2027-01-01 04:35:36"
     },
-    "tanda_tangan": "SDv2FrGfSTUzgdiTJOaniB4yhda9j0TlV/3QnX6dzWfoqTfdJtsoglYrMydbv/ZmJAikf4ZKyCzsjNwAVOMFWg+fjHDG57cpolJjBedAo+8uou9FXuWDEYztetlf71rBwIkd5+oj/2HYmfGodmbpas0WJhrKvprfVHRG23OO+RLvjy1zroymoLrH62dcWtH35/qrZADYme+R8btoV7xWfPylA9jGNLcZqtpUccZ3NEHrAeqoRZuCXr9rU6Q3Zx4FK3sJD8pk0iKazu/knWiZMZ+zq12duPlmjO1UFfWYFGModouqjBh2h7eFkCx1CZBWZSA4v+ugU3mGjbXyGpT1Jw=="
+    "tanda_tangan": "BdFOjaulnJEdYlbb41Fu1f5Op+BlupByrtFuhmISWFsYUYxdhgx+07VLC5FH9WtnIFsFSSp50k4JlwdX5lkz/k5fHBj+cRj6iNG1eVPy398MhSHoE7Zsp6UrjUkL5Iuc1WvKsqCXX5LW3A9ohk3BvFH49/2C7ECNh2u2MzMESePNar9UzCxTOyOJfv3Xw2sXUI3LO2BAA5wvNXkA9p1Kdaj53OcAlNEiQzZ5X8fvXbeYwYzBAV58xX9t4MpHWU0CxG4oLtRqQa7pv6uotKj34PaWP03Y9MHlB+87I5mVcHsOri4sFJVaGvrfnSYN3BQPTf0ORYblbbPVWucyry4lhw=="
 }
