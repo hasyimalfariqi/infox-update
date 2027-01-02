@@ -2,16 +2,16 @@
     "payload": {
         "jenis": "update",
         "paket": "infox",
-        "versi": "0.1.0.266",
-        "commit": "ecd96deee818",
-        "tanggal": "2027-01-01 02:46",
-        "sha256": "c02544d195260a8d236205a3a456ccd7e3b64e28067864058ccd39c21695436e",
-        "ukuran": 6369583,
-        "berkas": "infox-0.1.0.266-ecd96deee818.ixu",
-        "zip_sha256": "baed207d367a898610153102e50105ca6a4597a3ec3e6bbf35c3550dceae52ef",
+        "versi": "0.1.0.269",
+        "commit": "79b8156d71c8",
+        "tanggal": "2027-01-02 01:55",
+        "sha256": "e4de70505aceb8a2c9982af98b9c0f0e88696c34f40f6d2ca4c0055c070e4f9d",
+        "ukuran": 6369757,
+        "berkas": "infox-0.1.0.269-79b8156d71c8.ixu",
+        "zip_sha256": "3e7a9cc7f50f86f11d43f9b1e85faca9252317d80ba2e31ce6ca2adaf7b57555",
         "enkripsi": "aes-256-gcm",
-        "catatan": "Custom Sale Out: barang bisa diambil dari No. Promo, dari yang terjual atau dari daftar barang promo. Qty, harga, potongan, dan keterangan bisa diubah di tabel. Nilai stok tidak ikut tercetak.",
-        "terbit": "2027-01-01 04:35:36"
+        "catatan": "Purchase Order: daftar order per supplier tampil lagi walau ada barang yang sedang promo. Pengaman tambahan untuk akses dari luar jaringan toko.",
+        "terbit": "2027-01-02 01:59:43"
     },
-    "tanda_tangan": "BdFOjaulnJEdYlbb41Fu1f5Op+BlupByrtFuhmISWFsYUYxdhgx+07VLC5FH9WtnIFsFSSp50k4JlwdX5lkz/k5fHBj+cRj6iNG1eVPy398MhSHoE7Zsp6UrjUkL5Iuc1WvKsqCXX5LW3A9ohk3BvFH49/2C7ECNh2u2MzMESePNar9UzCxTOyOJfv3Xw2sXUI3LO2BAA5wvNXkA9p1Kdaj53OcAlNEiQzZ5X8fvXbeYwYzBAV58xX9t4MpHWU0CxG4oLtRqQa7pv6uotKj34PaWP03Y9MHlB+87I5mVcHsOri4sFJVaGvrfnSYN3BQPTf0ORYblbbPVWucyry4lhw=="
+    "tanda_tangan": "KLPaPYUtV7BJ7LFvIlVhDTRYqtUPaC9W6HbyQKYGsKlWuhXDpZNLocaIEab9jeoTGGplXRhMvYL19QmdIlF7SaEVBPjatD5v/N2lVgNYwQnxOl3Q8JsiX9ZSlA3I6aezjqpujZEo3NFyeiafly2qBONtH6+GwDZLECKtQiTNKwX9EeyI3nxShkPJ8TFrCR3mvQodUnTiv4bOUMiEQEy42/3FsNa70cHzFpObqAe/UgaMERpM8L/KxO6BOvL53HlwMly0EPDN4mTju2yRr3enrh5OA0U0kw9hJ3imoTt1Hn4JSaZYjhWpMraCoDrGh2ktCHBmKbXVqHE6WQ63jMaoNg=="
 }
